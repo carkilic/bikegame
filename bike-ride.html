@@ -1,0 +1,248 @@
+<!doctype html>
+
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biking with Calliope fun edition</title>
+  <style>
+   * { box-sizing: border-box; }
+
+
+   body {
+     min-height: 100vh;
+     margin: 0;
+     padding: 24px;
+     display: grid;
+     place-items: center;
+     background: #d2fffd;
+     color: #1c3027;
+     font: 1rem/1.6 system-ui, sans-serif;
+   }
+
+
+    main {
+     width: min(100%, 50rem);
+     padding: clamp(24px, 6vw, 56px);
+     border: 1px solid #000000;
+     background: #ffffff;
+     text-align: center;
+   }
+
+
+
+   h1 {
+     margin: 0;
+     font: 700 clamp(2.25rem, 7vw, 3.75rem)/1.06;
+     letter-spacing: -.045em;
+   }
+
+
+   p { margin: 1.25rem 0; }
+
+
+   nav {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: .75rem;
+   }
+
+
+   a {
+     padding: .65rem 1.15rem;
+     border: 1px solid #000000;
+     background: #ffffff;
+     color: rgb(0, 0, 0);
+     font-weight: 600;
+     text-decoration: none;
+   }
+
+   .arrow-btn {
+      font-size: 24px;
+      padding: 10px 15px;
+      cursor: pointer;
+      border: 1px solid #ccc;
+      background-color: #f9f9f9;
+      border-radius: 5px;
+    }
+    .arrow-btn:hover {
+      background-color: #e0e0e0;
+    }
+
+
+   a:hover { background: #8dfef1; }
+   a:focus-visible { outline: 3px solid #986018; outline-offset: 3px; }
+
+
+   .ending, main:has(.ending:target) .start { display: none; }
+   .ending:target { display: block; }
+   
+
+ </style>
+
+</head>
+<body>
+  <h1>Calliope's Epic Bike Ride</h1>
+
+
+  <main>
+      <section class="start" id="start">
+          <img src="barttrax.png" alt="Description of the image" width="500">
+          <img src="bikers.png" alt="Description of the image" width="500">
+        <h1>We just hopped off the train at West Oakland BART Station.</h1>
+        <p>Yay I love biking in Oakland. Ok Were out of the station on Mandela Pkwy. Should we hang out in West Oakland a little?? Or would you rather head through downtown? </p>
+        <nav aria-label="North/East">
+          <a href="#westoak">← West Oakland</a>
+          <a href="#dt">Downtown →</a>
+        </nav>
+      </section>
+  
+
+    <section class="ending" id="westoak" tabindex="-1">
+      <h1>Woah what the hell these streets are bad</h1>
+      <p>We're biking down Mandela Pkwy now. There's a seperated bike lane, which is good. But also a lot of glass. Let's head up West Grand Ave</p>
+      <nav aria-label="West Grand"><a href="#WG">Up West Grand</a></nav>
+    </section>
+
+
+    <section 
+    class="ending" id="WG" tabindex="-1">
+    <img src="hyphyburg.png" alt="Description of the image" width="500">
+      <h1>Is that a Hyphy Burger?</h1>
+      <p>mm I'm hungry. Should we stop for a bite or head up to Telegraph Ave?</p>
+      <nav aria-label="HyphyBurger">
+        <a href="#HyphyBurger">Let's Eat →</a>
+        <a href="#Keepriding">Keep riding</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="HyphyBurger" tabindex="-1">
+      <h1>that was a tasy burger lets keep riding</h1>
+      <img src="eating.png" alt="Play sound" style="cursor: pointer;" onclick="toggleAudio()" width="500">
+      <audio id="myAudio" src="Thotiana .mp3"></audio>
+      <script>
+        function toggleAudio() {
+          const audio = document.getElementById("myAudio");
+          const a = document.getElementById("Telegraph");
+          if (audio.paused) {
+            audio.play();
+          } else {
+            audio.pause();
+            audio.currentTime = 0; 
+          }
+        }
+        function stopAudio() {
+          const audio = document.getElementById("myAudio");
+            audio.pause();
+            audio.currentTime = 0; 
+          }
+      </script>
+
+      <p>On to Telegraph!</p>
+      <nav aria-label="Telegraph">
+        <a href="#Telegraph" onclick="stopAudio()">← Telegraph</a>
+        <a href="#start" onclick="stopAudio()">Start Over</a>
+      </nav>
+    </section>
+
+      <section class="ending" id="Keepriding" tabindex="-1">
+      <h1>who needs a burger anyway. Wow! Telegraph is busy</h1>
+      <p>But at least there is a protected bike lane. I wonder if Shattuck would be better</p>
+      <nav aria-label="Telegraph/Shattuckt">
+        <a href="#staytelegraph">← Stay on Telegraph</a>
+        <a href="#Shattuck">Check out Shattuck →</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="Telegraph" tabindex="-1">
+      <h1>Wow! Telegraph is busy</h1>
+      <p>But at least there is a protected bike lane. I wonder if Shattuck would be better</p>
+      <nav aria-label="Telegraph/Shattuckt">
+        <a href="#staytelegraph">← Stay on Telegraph</a>
+        <a href="#Shattuck">Check out Shattuck →</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+
+    <section class="ending" id="staytelegraph" tabindex="-1">
+      <h1>nice we coasted through temescal until 51st street. </h1>
+      <p> this is a pretty bad intersection. Maybe let's just get drunk in temescal and take MacCarthur BART back</p>
+      <nav aria-label="telegraph">
+        <a href="#start">Start Over</a>
+        <a href="#map"> Look at bike collisions more in depth</a>
+      </nav>
+
+    </section>
+        <section class="ending" id="Shattuck" tabindex="-1">
+      <h1>oh fuuck its fucking busy lets just ride </h1>
+      <p> idk we can make it to the Berkeley border. someone died in a crash at 51st and shattuck in 2025</p>
+      <nav aria-label="Shattucl">
+        <a href="#start">Start Over</a>
+        <a href="#map"> Look at bike collisions more in depth</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="dt" tabindex="-1">
+      <h1>To Downtown</h1>
+      <p>Once we cross the freeway on 14th street, there's a protected bike lane through downtown that will take up to the lake. Hell yah.</p>
+      <nav aria-label="Detour/International">
+        <a href="#detour">← Lake Detour</a>
+        <a href="#international">International →</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="detour" tabindex="-1">
+      <img src="lakemerritt.png" alt="Description of the image" width="500">
+      <h1>Lake Detour. I love the lake</h1>
+      <p>Biking can be tricky here. The downtown side is pretty much all protected bike lane. 
+        But the East side is still dangerous to ride on. They have been building the protected bike lane for a long time now.</p>
+      <nav aria-label="International">
+        <a href="#international">International →</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="international" tabindex="-1">
+      <h1>Now we're on International</h1>
+      <p>The conditions arent that great tbh</p>
+      <nav aria-label="Neighborhood/International">
+        <a href="#neighborhood">← Neighborhoods</a>
+        <a href="#stayinternational">Stay International →</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="neighborhood" tabindex="-1">
+      <h1>we're lost</h1>
+      <p>it's confusing when you don't bike on a main road</p>
+      <nav aria-label="neighborhood">
+        <a href="#start">Start Over</a>
+        <a href="#map"> Look at bike collisions more in depth</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="stayinternational" tabindex="-1">
+      <h1>woah it's way too busy to bike on here</h1>
+      <p> international has a really high crash rate. you can even see which road is international from the dots of bike crashes on the map. lowkey someone died biking on international</p>
+      <nav aria-label="neighborhood">
+        <a href="#start">Start Over</a>
+        <a href="#map"> Look at bike collisions more in depth</a>
+      </nav>
+    </section>
+
+      <section class="ending" id="map" tabindex="-1">
+      <h1>In 2025, there were X bike and car collisions in Oakland.</h1>
+      <iframe src="bikewaymap.html" width="100%" height="500px" style="border:none;"></iframe>
+      <p> In 2025, there were two deaths. In 2024, there were seven! </p>
+      <nav aria-label="map">
+        <a href="#start">Ride again!</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
