@@ -112,21 +112,10 @@
     <img src="hyphyburg.png" alt="Description of the image" width="500">
       <h1>Is that a Hyphy Burger?</h1>
       <p>mm I'm hungry. Should we stop for a bite or head up to Telegraph Ave?</p>
-      <nav aria-label="HyphyBurger">
-        <a href="#HyphyBurger">Let's Eat →</a>
-        <a href="#Keepriding">Keep riding</a>
-        <a href="#start">Start Over</a>
-      </nav>
-    </section>
-
-    <section class="ending" id="HyphyBurger" tabindex="-1">
-      <h1>that was a tasy burger lets keep riding</h1>
-      <img src="eating.png" alt="Play sound" style="cursor: pointer;" onclick="toggleAudio()" width="500">
-      <audio id="myAudio" src="Thotiana .mp3"></audio>
       <script>
         function toggleAudio() {
           const audio = document.getElementById("myAudio");
-          const a = document.getElementById("Telegraph");
+          const a = document.getElementById("HyphyBurger");
           if (audio.paused) {
             audio.play();
           } else {
@@ -140,6 +129,18 @@
             audio.currentTime = 0; 
           }
       </script>
+      <nav aria-label="HyphyBurger">
+        <a href="#HyphyBurger" onclick="toggleAudio()">Let's Eat →</a>
+        <a href="#Keepriding">Keep riding</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="HyphyBurger" tabindex="-1">
+      <h1>that was a tasy burger lets keep riding</h1>
+      <img src="eating.png" width="500">
+      <audio id="myAudio" src="Thotiana .mp3"></audio>
+      
 
       <p>On to Telegraph!</p>
       <nav aria-label="Telegraph">
@@ -189,6 +190,7 @@
 
     <section class="ending" id="dt" tabindex="-1">
       <h1>To Downtown</h1>
+      <img src="downtown.png" width="500">
       <p>Once we cross the freeway on 14th street, there's a protected bike lane through downtown that will take up to the lake. Hell yah.</p>
       <nav aria-label="Detour/International">
         <a href="#detour">← Lake Detour</a>
@@ -209,6 +211,7 @@
 
     <section class="ending" id="international" tabindex="-1">
       <h1>Now we're on International</h1>
+      <img src="internationalstreet.png" width="500">
       <p>The conditions arent that great tbh</p>
       <nav aria-label="Neighborhood/International">
         <a href="#neighborhood">← Neighborhoods</a>
