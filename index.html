@@ -250,7 +250,7 @@
       <h1>Now we're on International Blvd.</h1>
       <img src="internationalstreet.png" width="500">
       <p>The conditions are not  great tbh. Cars are going too fast. There's bike lanes east of 54th St., but we're on 1st.
-       That's kinda far. Should we keep biking there or 
+       That's kinda far. Should we keep biking to the bahn mi? Or
         try to bike through some neighborhoods?
       </p>
       <nav aria-label="Neighborhood/International">
@@ -266,6 +266,52 @@
       <nav aria-label="neighborhood">
         <a href="#start">Start Over</a>
         <a href="#map"> Look at bike collisions more in depth</a>
+      </nav>
+    </section>
+    <section class="ending" id="stayinternational" tabindex="-1">
+      <h1>International is not made for riding bikes.</h1>
+      <img src="internationalstreet.png" width="500">
+      <p>The bahn mi place is close though. Orrrrr we could get burgers?
+      </p>
+      <nav aria-label="bahnmi/burger">
+        <a href="#bahnmi">← I want Bahn mi ba le</a>
+        <a href="#burger">Hyphy Burger plz →</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+        <section class="ending" id="bahnmi" tabindex="-1">
+      <h1>Best bahn mi in town</h1>
+      
+      <p>Too bad the road conditions are so bad on International. Bahn mi is gas tho. 
+      </p>
+      <nav aria-label="bahnmi/burger">
+        <a href="#burger">← I'm still hungry for burger</a>
+        <a href="#map"> Tell me more about biking conditions and show me a map ofbike collisions.</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section 
+    class="ending" id="burger" tabindex="-1">
+    <img src="hyphyburg.png" alt="Description of the image" width="500">
+      <h1>I see Hyphy Burger!</h1>
+      <p> Hyphy Burger on International hell yeah </p>
+      <nav aria-label="HyphyBurger">
+        <a href="#HyphyBurgerInter" onclick="toggleAudio()">Burger (hyphy till we die) →</a>
+        <a href="#stayinternational">Keep riding actually</a>
+        <a href="#start">Start Over</a>
+      </nav>
+    </section>
+
+    <section class="ending" id="HyphyBurgerInter" tabindex="-1">
+      <h1>Hell yah. Good burger.</h1>
+      <img src="eating.png" width="500">
+      <audio id="myAudio" src="Thotiana .mp3"></audio>
+      <p>Wow what an adventure to get this fucking burger. We almost died biking down International.. we wouldn't be the first</p>
+      <nav aria-label="Telegraph">
+        <a href="#map" onclick="stopAudio()">← Wait tell me more.</a>
+        <a href="#start" onclick="stopAudio()">Start Over</a>
       </nav>
     </section>
 
