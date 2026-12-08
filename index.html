@@ -17,6 +17,7 @@
      display: grid;
      place-items: center;
      background: #d2fffd;
+     background-image: url("background bike map.svg");
      color: #1c3027;
      font: 1rem/1.6 system-ui, sans-serif;
    }
@@ -25,7 +26,7 @@
     main {
      width: min(100%, 50rem);
      padding: clamp(24px, 6vw, 56px);
-     border: 1px solid #000000;
+     border: 4px solid #3f00d3;
      background: #ffffff;
      text-align: center;
    }
@@ -37,6 +38,7 @@
      font: 700 clamp(2.25rem, 7vw, 3.75rem)/1.06;
      letter-spacing: -.045em;
    }
+
 
 
    p { margin: 1.25rem 0; }
@@ -72,7 +74,7 @@
     }
 
 
-   a:hover { background: #8dfef1; }
+   a:hover { background: #b58dfe; }
    a:focus-visible { outline: 3px solid #986018; outline-offset: 3px; }
 
 
@@ -93,8 +95,8 @@
           <img src="barttrax.png" alt="Description of the image" width="500">
           <img src="bikers.png" alt="Description of the image" width="500">
         <p>Yaayyyy I love biking around Oakland. Let's go get some lunch (Oakland was named the best food city two years in a row). Let's get something to eat. Should we get burgers or a banh mi?<p>
-          <a href="#westoak">← Burgerz</a>
-          <a href="#dt">Banh mi →</a>
+          <a href="#westoak">Burgerz</a>
+          <a href="#dt">Banh mi</a>
         </nav>
       </section>
   
@@ -171,7 +173,7 @@
         I mean there's a lot of cars, but at least there is a protected bike lane. We could either stay on Telegraph or turn right on 27th to Broadway.</p>
         <audio id="gambinoAudio" src="gambinosong.mp3"></audio>
       <nav aria-label="Telegraph/Shattuckt">
-        <a href="#staytelegraph">← Stay on Telegraph</a>
+        <a href="#staytelegraph">Stay on Telegraph</a>
         <a href="#Broadway"> Go to Boradway</a>
         <a href="#gambino" onclick="toggleAudio2()">Wait, what song?</a>
         
@@ -206,7 +208,7 @@
         <h1>I like this ride. </h1>
       <img src="getdrunk.png" width="500">
       <p> We coasted down Telegraph pretty smoothly, but up here on 51st is a pretty bad intersection. 
-        maybe we should just get drunk in Temescal and take McCarthur BART back.</p>
+        maybe we should just get drunk in Temescal and take MacCarthur BART back.</p>
       <nav aria-label="telegraph">
 
         <a href="#map"> Cheers but I want to know more about bike crashes</a>
@@ -333,8 +335,8 @@
       <section class="ending" id="map" tabindex="-1">
       <h1>This is a map of bike crashes in 2024.</h1>
       <iframe src="bikewaymap2024.html" width="100%" height="500px" style="border:none;"></iframe>
-      <p>  In 2024, there were a total of 130 bike crashes in Oakland. Six bikers died due to crashes. And 123 bikers were injured. A lot of the crashes happen on bike lanes. 
-       <p> The blue lines are all of the bike lanes in Oakland. This makes sense-- it's where people are biking. But on International Blvd., where there is no bike like for a significant portion, there were 14 crashes. 
+      <p>  In 2024, there were a total of 130 bike crashes in Oakland. Six bikers died due to crashes. And 123 bikers were injured.  
+       <p> The blue lines are all of the bike lanes in Oakland. A lot of the crashes happen on bike lanes. This makes sense-- it's where people are biking. But on International Blvd., where there is no bike like for a significant portion, there were 14 crashes. 
         All of those crashes occured where there was no bike lane.
         </p>
       </br>
