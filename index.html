@@ -89,20 +89,19 @@
 
   <main>
       <section class="start" id="start">
+        <h1>We just hopped off the train at West Oakland BART Station.</h1>
           <img src="barttrax.png" alt="Description of the image" width="500">
           <img src="bikers.png" alt="Description of the image" width="500">
-        <h1>We just hopped off the train at West Oakland BART Station.</h1>
-        <p>Oakland is the top food city, so let's get something to eat. Would you rather get a burger or a banh mi? </p>
-        <nav aria-label="North/East">
-          <a href="#westoak">← Burger</a>
+        <p>Yaayyyy I love biking around Oakland. Let's go get some lunch (Oakland was named the best food city two years in a row). Let's get something to eat. Should we get burgers or a banh mi?<p>
+          <a href="#westoak">← Burgerz</a>
           <a href="#dt">Banh mi →</a>
         </nav>
       </section>
   
 
     <section class="ending" id="westoak" tabindex="-1">
-      <h1>Woah what the hell these streets are bad</h1>
-      <p>We're biking down Mandela Pkwy now. There's a separated bike lane, which is good. But also a lot of glass. 
+      <h1>Woah what the hell these streets are bad. </h1>
+      <p>We're biking down Mandela Pkwy now. There's a separated bike lane, which is good. But also a lot of glass in the lane. 
         Let's turn right on West Grand, see where we end up.</p>
       <nav aria-label="West Grand"><a href="#WG">Turn on West Grand Ave.</a></nav>
     </section>
@@ -110,9 +109,9 @@
 
     <section 
     class="ending" id="WG" tabindex="-1">
+    <h1>Hyphy Burger ahead!</h1>
     <img src="hyphyburg.png" alt="Description of the image" width="500">
-      <h1>I see Hyphy Burger!</h1>
-      <p>Mmmm burger. We could stop here. Are you hungry yet or do you wannna go somewhere else? </p>
+      <p>Mmmm burgers. We could stop here. Are you hungry yet or do you wannna go somewhere else? </p>
       <script>
         function toggleAudio() {
           const audio = document.getElementById("myAudio");
@@ -131,19 +130,20 @@
           }
       </script>
       <nav aria-label="HyphyBurger">
-        <a href="#HyphyBurger" onclick="toggleAudio()">Burger (hyphy till we die) →</a>
+        <a href="#HyphyBurger" onclick="toggleAudio()">Burger (hyphy till we die)</a>
         <a href="#Keepriding">Calliope can be hungry a little while longer.</a>
 
       </nav>
     </section>
 
     <section class="ending" id="HyphyBurger" tabindex="-1">
-      <h1>Hell yah. Good burger.</h1>
+      <h1>Hell yah. This is a good burger.</h1>
       <img src="eating.png" width="500">
       <audio id="myAudio" src="Thotiana .mp3"></audio>
-      <p>Why do they only play Bluefacein here? Let's keep riding tho.</p>
+      <p>But why do they only play Blueface in here? It's like everytime I come in, it's always Blueface. 
+        But its all good becasue the burgers are sooo good. Are you done? Should we keep riding? </p>
       <nav aria-label="Telegraph">
-        <a href="#Telegraph" onclick="stopAudio()">← Telegraph</a>
+        <a href="#Telegraph" onclick="stopAudio()">Keep riding</a>
 
       </nav>
     </section>
@@ -166,71 +166,73 @@
       </script>
       <section class="ending" id="Keepriding" tabindex="-1">
       <h1>Kinda rude since I'm showing you around. </h1>
-      <p>It's ok we can eat somewhere else. Wow Telegraph Ave, like that one song. 
-        I mean there's a lot of cars, but at least there is a protected bike lane. Not so bad.
-        Do you think Shattuck would be better?</p>
+      <img src="telegraphsign.png" width="500">
+      <p>But it's ok we can eat somewhere else. Wow, Telegraph Ave, like that one song. 
+        I mean there's a lot of cars, but at least there is a protected bike lane. We could either stay on Telegraph or turn right on 27th to Broadway.</p>
         <audio id="gambinoAudio" src="gambinosong.mp3"></audio>
       <nav aria-label="Telegraph/Shattuckt">
         <a href="#staytelegraph">← Stay on Telegraph</a>
-        <a href="#Shattuck">Check out Shattuck →</a>
-        <a href="#gambino" onclick="toggleAudio2()">Wait what song? →</a>
+        <a href="#Broadway"> Go to Boradway</a>
+        <a href="#gambino" onclick="toggleAudio2()">Wait, what song?</a>
         
       </nav>
     </section>
     <section class="ending" id="gambino" tabindex="-1">
       <h1>The Childish Gambino song</h1>
+      <img src="gambino.png" width="200">
       <p>Can't believe you don't know it.</p>
       <nav aria-label="on track">
-        <a href="#staytelegraph" onclick="stopAudio2()">← I liked the song so let's keep riding on Telegraph</a>
-        <a href="#Shattuck" onclick="stopAudio2()">Why are you doing this to me, take me to Shattuck →</a>
+        <a href="#staytelegraph" onclick="stopAudio2()">← I like this song. Let's keep riding on Telegraph</a>
+        <a href="#Broadway" onclick="stopAudio2()">Ok you clearly just want to show that you figured out how to code a song to play when you click something. Let's go to Broadway →</a>
 
       </nav>
     </section>
 
     <section class="ending" id="Telegraph" tabindex="-1">
-      <h1>Wow! Telegraph is busy</h1>
-      <p>Wow Telegraph Ave, like that one song. 
-        I mean there's a lot of cars, but at least there is a protected bike lane. Not so bad.
-        Do you think Shattuck would be better?</p>
+      <h1> Holy shit, Telegraph is busy</h1>
+      <img src="telegraphsign.png" width="500">
+      <p>Wow, Telegraph Ave. Like that one song. 
+         I mean there's a lot of cars, but at least there is a protected bike lane. We could either stay on Telegraph or turn right on 27th to Broadway. </p>
       <nav aria-label="Telegraph/Shattuckt">
-        <a href="#staytelegraph">← Stay on Telegraph</a>
-        <a href="#Shattuck">Check out Shattuck →</a>
-        <a href="#gambino" onclick="toggleAudio2()">Wait what song? →</a>
+        <a href="#staytelegraph">Stay on Telegraph</a>
+        <a href="#Broadway">Let's go to Broadway</a>
+        <a href="#gambino" onclick="toggleAudio2()">Wait, what song?</a>
    
       </nav>
     </section>
 
 
     <section class="ending" id="staytelegraph" tabindex="-1">
-      <h1>I like this ride. </h1>
-      <p> We coasted on Telegraph pretty smoothly. Up here on 51st St is a pretty bad intersection. 
-        Maybe let's just get drunk in Temescal and take MacCarthur BART back. Cheers!</p>
+        <h1>I like this ride. </h1>
+      <img src="getdrunk.png" width="500">
+      <p> We coasted down Telegraph pretty smoothly, but up here on 51st is a pretty bad intersection. 
+        maybe we should just get drunk in Temescal and take McCarthur BART back.</p>
       <nav aria-label="telegraph">
 
-        <a href="#map"> Look at bike collisions more in depth</a>
+        <a href="#map"> Cheers but I want to know more about bike crashes</a>
       </nav>
 
     </section>
-        <section class="ending" id="Shattuck" tabindex="-1">
-      <h1>Oh fuuck its fucking busy here! </h1>
-      <p> One lane? No left turn lanes? No bike lanes barrier? This is a recipe for a disaster. 
-        Idk if we should keep riding. Shattuck is a bad biking road, someone died in a bike and car collision at Shattuck and 51st in 2025</p>
+        <section class="ending" id="Broadway" tabindex="-1">
+      <h1>Oh yikes this is not good </h1>
+      <img src="crash.png" width="500">
+      <p> First of all there are huge potholes (see: Michael's app). Second off, someone died at Broadway and 27th in 2024. I do not like that.</p>
       <nav aria-label="Shattucl">
 
-        <a href="#map"> Look at bike collisions more in depth</a>
+        <a href="#map"> Wait people die while biking? Show me some data.</a>
       </nav>
     </section>
 
     <section class="ending" id="dt" tabindex="-1">
-      <h1>I like biking to downtown.</h1>
+      <h1>I like biking downtown.</h1>
       <img src="downtown.png" width="500">
-      <p>On 14th st. we get to pass the weird cereal factory. Then after we go over the bride ontop of 
-        580, there's a protected bike lane  that will take us to Lake Merritt. The lane is nice too. 
-        It feels safe. Hell yah. </br> Should we take a little detour by the lake? Or would you rather head into East Oaklnd for some grub?</p>
+      <p>Biking on 14th St. we get to pass the weird cereal factory.
+       and after the freeway, there's a protected bike lane that will take us to Lake Merritt.  
+      It feels safe. Hell yah. </p> <p> Should we take a little detour by the lake? Or would you rather head into East Oakland for that banh mi?</p>
 
       <nav aria-label="Detour/International">
-        <a href="#detour"> ← Lake Detour</a>
-        <a href="#international">I'm hungry asf →</a>
+        <a href="#detour"> Lake detour</a>
+        <a href="#international">I'm hungry asf</a>
 
       </nav>
     </section>
@@ -239,55 +241,56 @@
       <img src="lakemerritt.png" alt="Description of the image" width="500">
       <h1>Lake Merritt is like the best place ever.</h1>
       <p>It's a little stinky though and biking can be tricky here. Check out the map I drew. The downtown side is pretty much all protected bike lane. 
-        But the East side is still dangerous to ride on. They have been building the protected bike lane for a long time now. And when you want to get 
+        But the East side is still dangerous to ride on. They were supposed to finish the bike lane this year. And when you want to get 
       off the road because cars are driving all crazy style, there's hella pedestrians. And you can't hit them.</p>
       <nav aria-label="International">
-        <a href="#international">Keep going to East Oakland →</a>
+        <a href="#international"> Obviously you can't hit them. Can we get our banh mi? </a>
       </nav>
     </section>
 
     <section class="ending" id="international" tabindex="-1">
       <h1>Now we're on International Blvd.</h1>
       <img src="internationalstreet.png" width="500">
-      <p>The conditions are not  great tbh. Cars are going too fast. There's bike lanes east of 54th St., but we're on 1st.
-       That's kinda far. Should we keep biking to the banh mi? Or
+      <p>And the conditions are not  great tbh. Cars are going fucking fast as fuck. There's bike lanes east of 54th St., but we're on 1st.
+       That's kind of far. Should we keep biking to the banh mi on International? Or
         try to bike through some neighborhoods?
       </p>
       <nav aria-label="Neighborhood/International">
-        <a href="#neighborhood">← Neighborhoods</a>
-        <a href="#stayinternational">Stay International →</a>
+        <a href="#neighborhood">Let's go through the neighborhoods</a>
+        <a href="#stayinternational">Stay on International (I'm not scared)</a>
 
       </nav>
     </section>
 
     <section class="ending" id="neighborhood" tabindex="-1">
-      <h1>we're lost</h1>
-      <p>it's confusing when you don't bike on a main road</p>
+      <h1>We're lost</h1>
+      <img src="lost.png" width="200">
+      <p>It's so confusing when you don't bike on a main road. Damn, I don't even know how to get back on the main road.</p>
       <nav aria-label="neighborhood">
 
-        <a href="#map"> Look at bike collisions more in depth</a>
+        <a href="#map"> Aren't you literally putting it into Google Maps?? Whatever, tell me more about why we shouldn't bike on a main road.</a>
       </nav>
     </section>
     <section class="ending" id="stayinternational" tabindex="-1">
-      <h1>International is not made for riding bikes.</h1>
+      <h1>Srsly, International is not made for riding bikes.</h1>
       <img src="internationalstreet.png" width="500">
-      <p>The banh mi place is close though. Orrrrr we could get burgers?
+      <p>Banh Mi Ba Le is close though. Orrrrr, hear me out, we could get burgers?
       </p>
       <nav aria-label="bahnmi/burger">
-        <a href="#bahnmi">← I want Banh mi ba le</a>
-        <a href="#burger">Hyphy Burger plz →</a>
+        <a href="#bahnmi">I want a bahn mi</a>
+        <a href="#burger">Hyphy Burger plz </a>
+        <a href="#stayinternational2"> I'm not hungry anymore. Let's just keep biking.</a>
 
       </nav>
     </section>
 
         <section class="ending" id="bahnmi" tabindex="-1">
       <h1>Best banh mi in town</h1>
-      
-      <p>Too bad the road conditions are so bad on International. Banh mi is gas tho. 
+      <img src="banhmi.png" width="300">
+      <p>I love this place. It's too bad there on so many bike crashes on International. Otherwise I would be going here everyday. Banh mi is still gas tho. 
       </p>
       <nav aria-label="bahnmi/burger">
-        <a href="#burger">← I'm still hungry for burger</a>
-        <a href="#map"> Tell me more about biking conditions and show me a map of bike collisions.</a>
+        <a href="#map"> Why didn't you tell me about the crashes before we started biking here?</a>
 
       </nav>
     </section>
@@ -308,26 +311,32 @@
       <h1>Hell yah. Good burger.</h1>
       <img src="eating.png" width="500">
       <audio id="myAudio" src="Thotiana .mp3"></audio>
-      <p> Do they only play Blueface in here? Wow what an adventure to get this fucking burger. We almost died biking down International.. we wouldn't be the first</p>
-      <nav aria-label="Telegraph">
-        <a href="#map" onclick="stopAudio()">← Wait tell me more.</a>
+      <p> But why do they only play Blueface in here? It's like everytime I come in, it's always Blueface. 
+        But its all good becasue the burgers are sooo good. </p>
+        <p>It's too bad there are so many bike crashes on International otherwise I'd be getting a burg everyday. </p>
+      <nav aria-label="map">
+        <a href="#map" onclick="stopAudio()"> Wtf why didn't you tell me about the crashes before we started biking here?</a>
 
       </nav>
     </section>
 
     <section class="ending" id="stayinternational2" tabindex="-1">
-      <h1>woah it's way too busy to bike on here</h1>
-      <p> international has a really high crash rate. you can even see which road is international from the dots of bike crashes on the map. lowkey someone died biking on international</p>
+      <h1>Oh fuuck its fucking busy here!</h1>
+      <img src="crash.png" width="500">
+      <p> Ther's a lot of bike crashes on International. It is not safe to bike on.</p>
       <nav aria-label="neighborhood">
 
-        <a href="#map"> Look at bike collisions more in depth</a>
+        <a href="#map"> Why didn't you say that before we started biking? Whatever, I wanna see a map.</a>
       </nav>
     </section>
 
       <section class="ending" id="map" tabindex="-1">
-      <h1>This is a map of car and bike collisions in Oakland for 2024 and 2025.</h1>
-      <iframe src="bikewaymapv1.01.html" width="100%" height="500px" style="border:none;"></iframe>
-      <p> The blue lines are all of the bike lanes in Oakland. This map shows the locations of bike collisions over the past two years. You can select just 2024 or just 2025 bike collisions. 
+      <h1>This is a map of bike crashes in 2024.</h1>
+      <iframe src="bikewaymap2024.html" width="100%" height="500px" style="border:none;"></iframe>
+      <p>  In 2024, there were a total of 130 bike crashes in Oakland. Six bikers died due to crashes. And 123 bikers were injured. A lot of the crashes happen on bike lanes. 
+       <p> The blue lines are all of the bike lanes in Oakland. This makes sense-- it's where people are biking. But on International Blvd., where there is no bike like for a significant portion, there were 14 crashes. 
+        All of those crashes occured where there was no bike lane.
+        </p>
       </br>
      </p>
       <nav aria-label="map">
